@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free 10-Rule Pocket Cheat Sheet + Stroke-Leak Tracker · EagleEye Golf App</title>
+<meta name="description" content="Free printable two-page golf field guide: 10 rules weekend golfers argue about most with visual drop diagrams, plus an 18-hole stroke-leak tracker and practice plan.">
+<!-- Apple Smart App Banner. app-id is required. app-argument is optional and is passed to the app only if it is already installed (see landing_page_copy.md). Campaign tag: ct=web_golf. -->
+<meta name="apple-itunes-app" content="app-id=6793305657, app-argument=https://apps.apple.com/us/app/eagleeye-golf-app/id6793305657?pt=129203737&ct=web_golf&mt=8">
+<link rel="canonical" href="https://eagleeyelabsllc.com/golf/cheatsheet/">
+<meta property="og:title" content="Free 10-Rule Golf Pocket Cheat Sheet + 18-Hole Stroke-Leak Tracker">
+<meta property="og:description" content="Printable two-page golf field guide with visual drop diagrams, 18-hole stroke-leak tracker, and 60-minute practice plan. Direct PDF download — no email required.">
+<meta property="og:image" content="https://eagleeyelabsllc.com/golf/cheatsheet/v2_page-1.png">
+<meta property="og:url" content="https://eagleeyelabsllc.com/golf/cheatsheet/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#07080a">
+<style>
+  :root {
+    --bg: #07080a; --bg-2: #0c0d10; --elev: #12141a; --fg: #f4f0e6; --muted: #9a9488; --dim: #6e6a62;
+    --gold: #d4b347; --gold-soft: #e6c76b; --gold-deep: #8c701f;
+    --line: rgba(212, 179, 71, 0.16); --line-strong: rgba(212, 179, 71, 0.38);
+    --font: "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --display: "Cormorant Garamond", "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font); line-height: 1.55; font-size: 16px; }
+  a { color: var(--gold-soft); }
+  .wrap { width: min(1080px, 100% - 2rem); margin: 0 auto; }
+header.nav { border-bottom: 1px solid var(--line); }
+  header.nav .wrap { display: flex; align-items: center; gap: 12px; height: 64px; }
+  header.nav img { width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line-strong); }
+  header.nav .name { font-weight: 700; letter-spacing: .2px; }
+  header.nav .name span { color: var(--gold); }
+  header.nav a.small { margin-left: auto; font-size: 14px; text-decoration: none; }
+
+  .hero { padding: 48px 0 36px; }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: center; }
+  .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: 2px; font-size: 12px; font-weight: 700; margin: 0 0 10px; }
+  h1 { font-family: var(--display); font-weight: 600; font-size: clamp(36px, 6vw, 60px); line-height: 1.02; margin: 0 0 16px; }
+  h1 em { color: var(--gold-soft); font-style: normal; }
+  .sub { color: #d6d0c2; font-size: 18px; margin: 0 0 24px; max-width: 36em; }
+  h2 { font-family: var(--display); font-weight: 600; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; margin: 0 0 18px; }
+
+  .card { background: var(--elev); border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+
+
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: inherit; font-weight: 700; border-radius: 12px; padding: 13px 18px; text-decoration: none; cursor: pointer; border: 1px solid transparent; }
+  .btn-gold { background: var(--gold); color: #0b0c0e; }
+  .btn-gold:hover { background: var(--gold-soft); }
+  .btn-ghost { border-color: var(--line-strong); color: var(--fg); background: transparent; }
+  .privacy-note { font-size: 13px; color: var(--muted); margin: 4px 0 0; }
+
+
+.preview-stack { position: relative; padding: 0 22px 20px 0; }
+  .preview { border-radius: 12px; border: 1px solid rgba(212,175,55,.45); overflow: hidden; background: #fff; box-shadow: 0 28px 70px rgba(0,0,0,.55); position: relative; z-index: 2; }
+  .preview-back { position: absolute; top: 18px; right: 0; width: 88%; border-radius: 12px; border: 1px solid rgba(212,175,55,.3); overflow: hidden; background: #fff; box-shadow: 0 22px 60px rgba(0,0,0,.5); transform: rotate(2.5deg); z-index: 1; opacity: .94; }
+  .preview img, .preview-back img { display: block; width: 100%; height: auto; }
+  .preview-cap { text-align: center; color: var(--muted); font-size: 13px; margin-top: 10px; }
+
+  section { padding: 40px 0; border-top: 1px solid var(--line); }
+  .bullets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .bullets .card h3 { margin: 0 0 6px; font-size: 18px; color: var(--gold-soft); }
+  .bullets .card p { margin: 0; color: #d6d0c2; font-size: 15px; }
+
+  .app-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 32px; align-items: start; }
+  .facts { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; }
+  .facts li { padding-left: 26px; position: relative; color: #e3ddcf; }
+  .facts li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--gold); font-weight: 700; }
+  .rating { display: inline-block; margin-top: 14px; padding: 6px 12px; border-radius: 99px; border: 1px solid var(--line-strong); color: var(--gold-soft); font-size: 14px; }
+
+  details { border-bottom: 1px solid var(--line); padding: 12px 0; }
+  summary { cursor: pointer; font-weight: 700; }
+  details p { color: #d6d0c2; margin: 8px 0 4px; }
+
+  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; }
+  footer a { color: var(--muted); }
+
+  @media (max-width: 820px) {
+    .hero-grid, .app-grid { grid-template-columns: 1fr; }
+    .bullets { grid-template-columns: 1fr; }
+    .facts { grid-template-columns: 1fr; }
+    .preview-stack { max-width: 420px; margin: 0 auto; padding-right: 18px; }
+    .hero { padding-top: 32px; }
+  }
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <img src="logo_small.png" alt="EagleEye Golf App logo">
+    <div class="name">EagleEye <span>Golf App</span></div>
+    <a class="small" href="https://apps.apple.com/us/app/eagleeye-golf-app/id6793305657?pt=129203737&ct=web_golf&mt=8">App Store</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Free printable · 2 pages</p>
+        <h1>Know the rule. <em>Find your stroke leaks.</em></h1>
+        <p class="sub">A free two-page field guide for golfers shooting 85–110: the 10 rules weekend golfers argue about most with visual drop diagrams on page 1, plus a printable 18-hole tracker and practice plan on page 2.</p>
+
+        <div class="card" id="get" style="padding:22px">
+          <a class="btn btn-gold" style="width:100%;font-size:16px;padding:15px 18px" href="./eagleeye_field_guide_v2.pdf" download>Download the Free PDF (2 pages)</a>
+          <p class="privacy-note" style="margin-top:10px;text-align:center">No email, no signup, no spam. Instant download (US Letter, 779 KB) — print double-sided or save to your phone.</p>
+          <div style="border-top:1px solid var(--line);margin:16px 0 14px"></div>
+          <a class="btn btn-ghost" style="width:100%" href="https://apps.apple.com/us/app/eagleeye-golf-app/id6793305657?pt=129203737&ct=web_golf&mt=8">Get EagleEye Golf App on the App Store</a>
+          <p class="privacy-note" style="margin-top:9px;text-align:center">No account · No ads · No subscription · Private on your iPhone</p>
+        </div>
+      </div>
+      <figure style="margin:0">
+        <div class="preview-stack">
+          <div class="preview"><img src="v2_page-1.png" alt="Page 1: 10-Rule Pocket Cheat Sheet with visual drop diagrams"></div>
+          <div class="preview-back"><img src="v2_page-2.png" alt="Page 2: Printable 18-Hole Stroke-Leak Tracker and Practice Plan"></div>
+        </div>
+        <figcaption class="preview-cap">Two US Letter pages (front &amp; back). Print double-sided or swipe on your iPhone.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>What&#8217;s inside</h2>
+      <div class="bullets">
+        <div class="card"><h3>10 rules + 4 drop diagrams</h3><p>Lost ball or out of bounds, provisional balls, red penalty areas, unplayable lies, free relief and more — in plain English with official rule numbers and quick visual drop drawings.</p></div>
+        <div class="card"><h3>An 18-hole stroke-leak tracker</h3><p>Tick penalties, missed-fairway side, greens in regulation, 3-putts, up-and-down misses and double bogeys as you play. The totals show your biggest leak.</p></div>
+        <div class="card"><h3>Post-round debrief + practice plan</h3><p>Rank your top three stroke leaks and follow the matching 60-minute range drill, so breaking 90 or 100 becomes a plan instead of a guess.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="app">
+    <div class="wrap app-grid">
+      <div>
+        <p class="eyebrow">Prefer it automatic?</p>
+        <h2>EagleEye Golf App for iPhone</h2>
+        <p style="color:#d6d0c2">Track the same leaks from the sheet, round after round, and see your patterns add up.</p>
+        <span class="rating">★ 5.0 from 8 US App Store ratings</span>
+        <p><a class="btn btn-gold" href="https://apps.apple.com/us/app/eagleeye-golf-app/id6793305657?pt=129203737&ct=web_golf&mt=8">Download on the App Store</a></p>
+      </div>
+      <div class="card">
+        <ul class="facts">
+          <li>Deep stats: stroke leaks, greens in regulation, fairways, miss patterns, putting, bunkers and penalties</li>
+          <li>Scan a paper scorecard with your camera (read on your iPhone)</li>
+          <li>No subscription</li>
+          <li>No account, ever</li>
+          <li>No ads</li>
+          <li>App Store privacy label: &#8220;Data Not Collected&#8221;</li>
+          <li>Free trial to test it out first (see the App Store for current details)</li>
+          <li>Then a single one-time unlock — no subscription</li>
+          <li>Requires iOS 17 or later</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>FAQ</h2>
+      <details><summary>Is the cheat sheet really free?</summary><p>Yes. One click downloads it straight away — no email, no account, no catch.</p></details>
+      <details><summary>Are the rules official?</summary><p>The summaries are based on the official Rules of Golf published by the USGA and The R&amp;A. They&#8217;re short on purpose. Local Rules at your course can change relief, and the official Rules are the final word.</p></details>
+      <details><summary>Can I print it?</summary><p>Yes. It&#8217;s two US Letter pages (8.5 × 11 in) — print double-sided to keep in your bag, or view on your iPhone.</p></details>
+      <details><summary>Do I need an account to use EagleEye?</summary><p>No. EagleEye has no account, no ads and no subscription. Your rounds stay on your iPhone.</p></details>
+      <details><summary>What does EagleEye cost?</summary><p>It&#8217;s a free download with a free trial. After that, a single one-time unlock — no subscription. Current trial details and price are shown on the App Store.</p></details>
+      <details><summary>Which phones does it work on?</summary><p>iPhone with iOS 17 or later.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 EagleEye Labs LLC</span>
+    <a href="mailto:eagleeyegolfapp@gmail.com">eagleeyegolfapp@gmail.com</a>
+    <a href="https://eagleeyegolfapp.github.io/EagleEye/privacy.html">Privacy Policy</a>
+    <a href="https://eagleeyegolfapp.github.io/EagleEye/support.html">Support</a>
+  </div>
+</footer>
+
+</body>
+</html>
